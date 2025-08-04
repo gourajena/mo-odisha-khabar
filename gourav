@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ମୋ ଓଡ଼ିଶା ଖବର | Mo Odisha Khabar</title>
+  <style>
+    body {
+      font-family: 'Noto Sans Oriya', sans-serif;
+      background-color: #f9f9f9;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    header {
+      background-color: #d62828;
+      color: white;
+      padding: 15px 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #f4a261;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+    .post {
+      background: white;
+      margin-bottom: 20px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .post h2 {
+      margin-top: 0;
+      color: #d62828;
+    }
+    footer {
+      background-color: #264653;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ମୋ ଓଡ଼ିଶା ଖବର</h1>
+    <p>ଓଡିଶା ର ଖାସ ଖବର, ଏଠାରେ ପଢନ୍ତୁ!</p>
+  </header>
+
+  <nav>
+    <a href="#">ଖବର</a>
+    <a href="#">ନିଯୁକ୍ତି</a>
+    <a href="#">ତ୍ୟୋହାର</a>
+    <a href="#">ଇତିହାସ</a>
+    <a href="#">ସହାୟତା</a>
+  </nav>
+
+  <div class="container">
+    <div class="post">
+      <h2>ପୁରୀ ର ରଥଯାତ୍ରା 2025: ଏବେ ଜଣନ୍ତୁ ନୂଆ ବ୍ୟବସ୍ଥା!</h2>
+      <p>ପୁରୀ ରେ ଏବେ ରଥଯାତ୍ରା 2025 ପାଇଁ ନୂଆ ନିୟମ ଲାଗୁ ହୋଇଛି । ଦର୍ଶନାର୍ଥୀଙ୍କ ପାଇଁ ଅନଲାଇନ ରେ ପ୍ରବେଶ ପାସ୍ ବ୍ୟବସ୍ଥା ଆରମ୍ଭ ହୋଇଛି ।...</p>
+    </div>
+
+    <div class="post">
+      <h2>OTET 2025 ଅନଲାଇନ ଆବେଦନ କେମିତି କରିବେ?</h2>
+      <p>OTET ପରୀକ୍ଷା ପାଇଁ ଆବେଦନ ପ୍ରକ୍ରିୟା ଆରମ୍ଭ ହୋଇଛି । ଏଠାରେ ଆପଣ ପୂରା ତଥ୍ୟ ଓ ଦଲିଲ ଯାଞ୍ଚ କରି ପାରିବେ ।...</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Mo Odisha Khabar | ସମସ୍ତ ସତ୍ୟ ଖବର ଆପଣଙ୍କ ପାଖକୁ</p>
+  </footer>
+</body>
+</html>
